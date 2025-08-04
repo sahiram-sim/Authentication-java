@@ -1,4 +1,4 @@
-package org.example.authentication.Reposatory;
+package org.example.authentication.repository;
 
 import org.example.authentication.model.User;
 import org.springframework.data.jpa.repository.JpaRepository;

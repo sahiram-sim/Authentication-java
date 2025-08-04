@@ -2,8 +2,8 @@ package org.example.authentication.controller;
 
 import java.util.Optional;
 
-import org.example.authentication.Reposatory.UserReposatory;
 import org.example.authentication.model.User;
+import org.example.authentication.repository.UserReposatory;
 import org.example.authentication.utils.AuthResponse;
 import org.example.authentication.utils.JwtValidator;
 import org.example.authentication.utils.LoginRequest;
